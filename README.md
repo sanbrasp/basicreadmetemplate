@@ -89,7 +89,3 @@ Any extras that should be documented
 If applicable
 
 ---
-
-
-
-©️ Author
